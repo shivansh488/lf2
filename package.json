@@ -1,0 +1,19 @@
+{
+  "name": "le-fiestus-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Le Fiestus 2026 — Annual Cultural Festival of JUIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "three": "^0.175.0",
+    "gsap": "^3.12.7"
+  }
+}
